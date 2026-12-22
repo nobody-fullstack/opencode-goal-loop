@@ -404,6 +404,11 @@ def cmd_run(args: argparse.Namespace) -> int:
             f"error: {ld / 'GOAL.md'} not found. Run `goal_loop.py init --workspace {workspace}` first."
         )
     ensure_state_file(ld)
+    if not args.agent:
+        print(
+            "[goal-loop] warning: no --agent given; safety guardrails from the "
+            "bundled `goal-loop` agent are not applied. Use `--agent goal-loop`."
+        )
     lock = acquire_lock(ld)
     try:
         run_state = load_run_state(ld)
@@ -655,7 +660,9 @@ def main(argv: list[str] | None = None) -> int:
         resolved = shutil.which(args.opencode)
         if resolved:
             args.opencode = resolved
-        elif not Path(args.opencode).exists():
+        elif Path(args.opencode).exists():
+            args.opencode = str(Path(args.opencode).resolve())
+        else:
             raise SystemExit(f"error: opencode executable not found: {args.opencode}")
     return int(args.func(args))
 
