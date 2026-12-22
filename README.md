@@ -2,6 +2,8 @@
 
 A durable, bounded autonomous goal loop for [OpenCode](https://opencode.ai) — a quality-of-life skill and runner for long-running, goal-driven work.
 
+> Community project, not an official OpenCode plugin. OpenCode maintainers steer Ralph-style loops to community projects; this skill works alongside the built-in `/goal` command.
+
 Give it a goal and a definition of done, and it keeps launching fresh `opencode run --auto` sessions until the goal is verified complete, blocked on a human, stopped with `.loop/STOP`, or a budget is reached.
 
 OpenCode V2 already ships a built-in `/goal` command for same-session loops. `goal-loop` complements it for headless, cross-session work: every iteration is a fresh session, so context limits, crashes, and restarts do not erase progress.
