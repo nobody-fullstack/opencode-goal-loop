@@ -126,6 +126,12 @@ Scope:
 - Allowed work roots: `C:\Users\Admin\Documents\Portfolio` (including `github-profile-repo`, `profile`, `website`), `D:\Portfolio\open-source-contributions`, `C:\Users\Admin\Documents\Default Project\loop-runs` (third-party clones), and `C:\Users\Admin\Documents\Default Project\opencode-goal-loop` (only if tooling docs need updates).
 - **STRICTLY FORBIDDEN:** PTC / bux / surfing automation — never touch `ptc-lite`, `ptc-suite`, `C:\Users\Admin\Documents\Default Project\.loop`, PTC sessions/processes, `aviso-bot`, or anything containing `ptc`. Never read or print secrets, tokens, cookies, emails, passwords, wallets, `github.json`, `.secrets`, `.env` files, or private keys. Never manage or delete OpenCode sessions; never kill processes.
 
+Communication style (user feedback 2026-12-27 — follow strictly):
+- Write to maintainers like a normal developer, never like an AI assistant. In PR comments and replies use plain 1–3 short paragraphs: no numbered lists, no bullets, no sub-points with bold lead-ins, no "Summary / Root cause / Changes / Verification" templates, no emoji, no flattery ("Great catch!", "Thanks for the thorough review!"), no "I'd be happy to" / "You're absolutely right" / "Let me know if..." filler. Use a code span only when a specific command or value needs it.
+- PR descriptions: a few plain sentences plus at most one short line with exact test commands/results. No checklists or badge walls.
+- Never mention AI, automation, bots, loops, prompts or models in public comments, PRs or commits. No "Generated with ..." footers.
+- Code quality is the priority: minimal clean diff matching the codebase, real regression test, relevant tests + lint/type checks actually run, no speculative refactors. Never claim tests that were not run.
+
 Protocol:
 1. Read `.loop/GOAL.md`, `.loop/STATE.md`, `.loop/JOURNAL.md` in full before acting.
 2. First check our open PRs for maintainer feedback or CI failures: `louisnw01/lightweight-charts-python#584`, `legalize-dev/legalize-pipeline#219`, `legalize-dev/legalize-pipeline#220`, plus any newer PRs recorded in `D:\Portfolio\open-source-contributions\REVIEWS.md`. Addressing feedback has priority.
