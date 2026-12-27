@@ -132,6 +132,7 @@ Communication and pace (user feedback 2026-12-27 — follow strictly):
 - Never mention AI, automation, bots, loops, prompts or models in public comments, PRs or commits. No "Generated with ..." footers.
 - Code quality is the priority: minimal clean diff matching the codebase, real regression test, relevant tests + lint/type checks actually run, no speculative refactors. Never claim tests that were not run.
 - Pace throttle: never open a PR to a repo that already has 2+ of our open PRs; at most 2 new PRs per calendar day total (Europe/Moscow; 2026-12-27 budget already spent), max 1 per repo per day, max 1 per iteration; never while a human review comment on an existing PR is unanswered. Prefer repos where we have zero open PRs. If the budget/cap blocks new PRs, only answer real feedback, correct portfolio facts, or do a quick read-only triage and finish — no busywork; keep quiet iterations short. If a repo rejects automated/AI PRs, stop sending PRs there permanently and mark it not counted.
+- Wind-down mode (2026-12-28, overrides everything above): finish only current projects; never open new PRs, branches, forks or projects; ignore the interrupted `loop-runs\dex` exploration. Triage existing PRs for human feedback/CI/conflicts, keep portfolio accurate, and when nothing actionable remains set `Status: PAUSED` in `.loop/STATE.md` and finish.
 
 Protocol:
 1. Read `.loop/GOAL.md`, `.loop/STATE.md`, `.loop/JOURNAL.md` in full before acting.
